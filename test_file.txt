@@ -1,0 +1,3 @@
+Este es un archivo de texto.
+El programa debe leer este texto.
+Fin del archivo.
